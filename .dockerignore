@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.example
+README.md
+CLAUDE.md
+claude-gateway
+.idea
+.claude
+docker-compose.yml
+.dockerignore

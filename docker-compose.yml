@@ -1,0 +1,10 @@
+services:
+  claude-gateway:
+    image: claude-gateway
+    ports:
+      - "8080:8080"
+    environment:
+      CLAUDE_OAUTH_TOKEN: ${CLAUDE_OAUTH_TOKEN:-sk-ant-oat01-YOUR-TOKEN-HERE}
+      VIRTUAL_KEYS: ${VIRTUAL_KEYS:-sk-proxy-key-1,sk-proxy-key-2}
+      PORT: ${PORT:-8080}
+    restart: unless-stopped
